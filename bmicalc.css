@@ -1,0 +1,79 @@
+body
+{
+    background: linear-gradient(to bottom right, rgb(21, 14, 209), rgb(48, 243, 48));
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+    margin: 0;
+    padding: 0;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+#BmiC
+{
+    color: rgb(255, 255, 255);
+}
+#TitleBMI
+{
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    font-size: 30px;
+    margin-top: 0;
+    padding-top: 0;
+    cursor: pointer;
+    text-decoration: none;
+}
+#BmiC
+{
+    
+    border-radius: 20px;
+}
+h1, p {
+    margin: 0;
+    padding: 0;
+}
+#BmiStruct
+{
+    border: 3px solid black;
+    background: linear-gradient(to top right,  rgb(31, 233, 255), rgb(210, 58, 227));
+    padding: 20px;
+    border-radius: 20px;
+    max-width: 470px;
+}
+.bigger
+{
+    font-size: 20px;
+}
+.button
+{
+    font-size: 27px;
+    text-align: center;
+    cursor: pointer;
+}
+
+#table
+{
+    padding: 10px;
+}
+.button
+{
+    border-radius: 25px;
+    background-color: rgb(38, 0, 188);
+    color: white;
+    cursor: pointer;
+}
+#button:hover
+{
+    background-color: rgb(209, 9, 9);
+}
+#bmi
+{
+    color: white;
+    font-size: 25px;
+
+}
+.pad
+{
+    padding: 15px;
+}

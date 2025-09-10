@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="calcalc.css">
+    
+    <title>Calorie Calculator</title>
+</head>
+<body>
+
+        <h1>
+        <a href="mainpg.html">
+        <div id="TitleBMI">PRLIFESTYLE</div>
+        </a>
+        </h1>
+
+    <br>
+
+    <h1 id="CalCalcTitle">Calorie Calculator</h1>
+    <br>
+
+        <div id="CalCalcStruct">
+            
+            <label for="Age">Age</label>
+            <input id="Age" class="bigger" type="number">
+            <br>
+            <label for="gender">Gender:</label>
+            <input id="Male" class="bigger button" type="radio" value="Male" name="gender">
+            <label for="Male">Male</label>
+            <input id="Female" class="bigger button" type="radio" value="Female" name="gender">
+            <label for="Female">Female</label>
+            <br>
+            <label for="Height">Height (cm):</label>
+            <input id="Height" class="bigger" type="number">
+            <br>
+            <label for="Weight">Weight (kg):</label>
+            <input id="Weight" class="bigger" type="number">
+            <br>
+            <label for="ActivityLevel">Activity Level:</label>
+            <select id="ActivityLevel" class="button" style="font-size: 20px; width: 270px;">
+                <option value="" disabled selected>Select activity level</option>
+                <option value="sedentary">Sedentary (little or no exercise)</option>
+                <option value="light">Lightly active (light exercise/sports 1-3 days/week)</option>
+                <option value="moderate">Moderately active (moderate exercise/sports 3-5 days/week)</option>
+                <option value="active">Active (hard exercise/sports 6-7 days a week)</option>
+                <option value="very_active">Very active (very hard exercise/sports & physical job)</option>
+            </select>
+            <br>
+            <br>
+
+            <button id="Calc" class="bigger, button" onclick="genderCheck()">Calculate</button>
+            <button id="Reset" class="bigger, button" onclick="reset()">Reset</button>
+            
+        </div>  
+        <p id="output"></p>
+        <script src="calcalc.js"></script>
+    </body>
+    </html>

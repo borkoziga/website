@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" href="bmi.png" type="image/png">
+        <title>BMI Calculator</title>
+        <link rel="stylesheet" href="bmicalc.css">
+    </head>
+    <body>    
+
+            
+        <h1>
+            <a href="mainpg.html">
+                <div id="TitleBMI">PRLIFESTYLE</div>
+            </a>
+        </h1>
+        
+        <h2>
+            <span id="BmiC" class="pad">BMI Calculator</span>
+        </h2>
+    <div style="display: flex; align-items: flex-start; gap: 20px;" class="pad">     
+        <div id="BmiStruct">
+            
+            <label for="Age">Age</label>
+            <input id="Age" class="bigger" type="number">
+            <br>
+            <label for="gender">Gender:</label>
+            <input id="Male" class="bigger button" type="radio" value="Male" name="gender">
+            <label for="Male">Male</label>
+            <input id="Female" class="bigger button" type="radio" value="Female" name="gender">
+            <label for="Female">Female</label>
+            <br>
+            <label for="Height">Height (cm):</label>
+            <input id="Height" class="bigger" type="number">
+            <br>
+            <label for="Weight">Weight (kg):</label>
+            <input id="Weight" class="bigger" type="number">
+            <br>
+            <br>
+            
+            <button id="Calc" class="bigger, button" onclick="genderCheck()">Calculate</button>
+            <button id="Reset" class="bigger, button" onclick="reset()">Reset</button>
+        </div>  
+
+        <br>
+        <canvas id="gaugeCanvas" width="500" height="300"></canvas>
+    </div>
+        <b><p id="bmi"></p></b>
+    <div class="pad">  
+        <table id="table" bgcolor="white" border="1">
+            <tr bgcolor="lightblue">
+                <th>BMI</th>
+                <th>Category</th>
+            </tr>
+            <tr bgcolor="white">
+                <td><16</td>
+                <td>Severe Thinness</td>
+            </tr>
+            <tr bgcolor="lightgray">
+                <td>16-17</td>
+                <td>Moderate Thinness</td>
+            </tr>
+            <tr bgcolor="white">
+                <td>17-18.5</td>
+                <td>Mild Thinness</td>
+            </tr>
+            <tr bgcolor="lightgray">
+                <td>18.5-25</td>
+                <td>Normal</td>
+            </tr>
+            <tr bgcolor="white">
+                <td>25-30</td>
+                <td>Overweight</td>
+            </tr>
+            <tr bgcolor="lightgray">
+                <td>30-35</td>
+                <td>Obese Class I</td>
+            </tr>
+            <tr bgcolor="white">
+                <td>35-40</td>
+                <td>Obese Class II</td>
+            </tr>
+            <tr bgcolor="lightgray">
+                <td>>40</td>
+                <td>Obese Class III</td>
+            </tr>
+        </table>
+</div> 
+
+
+        
+        <script src="bmicalc.js"></script>
+    </body>
+    
+</html>

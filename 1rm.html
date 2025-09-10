@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="slike/weightlifter.png" type="image/png">
+    <title>1RM Calculator</title>
+    <link rel="stylesheet" href="1rm.css">
+</head>
+<body>
+
+    <h1>
+        <a href="mainpg.html">
+            <div id="TitleBMI">PRLIFESTYLE</div>
+        </a>
+    </h1>
+
+    <br>
+
+    
+    <h1>1RM Calculator</h1>
+
+    <br>
+
+    <div id="OneRMstruct">
+        <label for="lift">Weight you lifted:</label>
+        <input id="lift" class="bigger" type="number" placeholder="Weight:">
+        <br>
+        <label for="reps">Repetitions:</label>
+        <input id="reps" class="bigger" type="number" placeholder="Enter a number of reps:">
+        <br>
+        <br>
+        <button id="Calc" class="bigger, button" onclick="Calc()">Calculate</button>
+        <button id="Reset" class="bigger, button" onclick="reset()">Reset</button>
+        <p id="result"></p>
+        
+    </div>
+    <script src="1rm.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weight Calculator</title>
+    <link rel="stylesheet" href="weightcalc.css">
+    <link rel="icon" href="slike/weight.png" type="image/png">
+</head>
+
+<body>
+
+    <h1>
+        <a href="mainpg.html">
+            <div id="TitleBMI">PRLIFESTYLE</div>
+        </a>
+    </h1>
+
+        <br>
+    <h1 class="white pad" >Weight Calculator</h1>
+    <br>
+    <div class="pad">
+        <div id="CalcStruct">
+            <label for="Height">Height (cm):</label>
+            <input id="Height" class="bigger" type="number" placeholder="Enter your height:">
+            <br>
+            <label for="Weight">Weight (kg):</label>
+            <input id="Weight" class="bigger" type="number" placeholder="Enter your weight:">
+            <br>
+            <label for="newHeight">New Height (cm):</label>
+            <input id="newHeight" class="bigger" type="number" placeholder="Enter your new height:">
+            <br>
+            <br>
+            <div class="button">
+                <button id="Calc" class="bigger button">Calculate</button>
+                <button id="Reset" class="bigger button">Reset</button>
+            </div>
+        </div>
+    </div>
+        <br>
+        <p id="calcWeight"></p>
+        <script src="weightcalc.js"></script>
+</body>
+</html>
